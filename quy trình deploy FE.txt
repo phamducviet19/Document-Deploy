@@ -1,0 +1,73 @@
+B1 : cài nginx
+- sudo apt update
+- sudo apt install nginx -y
+- sudo systemctl status nginx
+
+B2 : Kiểm tra cổng
+- sudo ufw status
+* Thêm cổng 80 vs 443 nếu chưa có :
+  + sudo ufw allow 80/tcp
+  + sudo ufw allow 443/tcp
+
+B3 : Tạo 
+- cd /etc/nginx
+- ls ( xem có thư mục sites-available ko)
+- cd sites-available
+- nano carshowroom.io.vn
+  paste vào => server {
+    listen 89;
+    server_name carshowroom.io.vn www.carshowroom.io.vn;
+
+    # Redirect HTTP to HTTPS
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name carshowroom.io.vn www.carshowroom.io.vn;
+
+    root /var/www/carshowroom.io.vn;
+    index index.html;
+
+    ssl_certificate /etc/ssl/carshowroom.io.vn.crt;  # Path to your SSL certificate
+    ssl_certificate_key /etc/ssl/carshowroom.io.vn.key;  # Path to your SSL certificate key
+
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers 'HIGH:!aNULL:!MD5:!3DES';
+    ssl_prefer_server_ciphers on;
+
+    # Security headers
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-XSS-Protection "1; mode=block" always;
+    add_header X-Frame-Options DENY always;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+
+- cat carshowroom.io.vn
+- sudo ufw allow 89/tcp
+- sudo ufw status
+- sudo ln -s /etc/nginx/sites-available/carshowroom.io.vn /etc/nginx/sites-enabled
+- cd /etc/ssl
+- nano carshowroom.io.vn.crt
+- nano carshowroom.io.vn.key
+- sudo nginx -t
+- sudo systemctl restart nginx
+- cd ..
+- cd ..
+- cd /etc/nginx/sites-available
+- ls ( xem có carshowroom.io.vn ko)
+- cat carshowroom.io.vn
+- openssl x509 -in /etc/ssl/carshowroom.io.vn.crt -text -noout | grep DNS 
+- cd /etc/ssl
+- sudo mkdir -p /var/www/carshowroom.io.vn
+  sudo chown -R $USER:$USER /var/www/carshowroom.io.vn
+  sudo chmod -R 755 /var/www
+- Bỏ code vào thư mục root /var/www/carshowroom.io.vn
+- sudo systemctl restart nginx
+Done
+
+

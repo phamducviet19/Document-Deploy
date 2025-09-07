@@ -1,0 +1,210 @@
+root@163-44-207-55:/# sudo apt install postgresql postgresql-contrib -y
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  libcommon-sense-perl libjson-perl libjson-xs-perl libllvm14 libpq5 libsensors-config libsensors5 libtypes-serialiser-perl postgresql-14 postgresql-client-14 postgresql-client-common postgresql-common sysstat
+Suggested packages:
+  lm-sensors postgresql-doc postgresql-doc-14 isag
+The following NEW packages will be installed:
+  libcommon-sense-perl libjson-perl libjson-xs-perl libllvm14 libpq5 libsensors-config libsensors5 libtypes-serialiser-perl postgresql postgresql-14 postgresql-client-14 postgresql-client-common postgresql-common postgresql-contrib
+  sysstat
+0 upgraded, 15 newly installed, 0 to remove and 114 not upgraded.
+Need to get 42.5 MB/42.5 MB of archives.
+After this operation, 162 MB of additional disk space will be used.
+Get:1 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 libcommon-sense-perl amd64 3.75-2build1 [21.1 kB]
+Get:2 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 libjson-perl all 4.04000-1 [81.8 kB]
+Get:3 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 libtypes-serialiser-perl all 1.01-1 [11.6 kB]
+Get:4 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 libjson-xs-perl amd64 4.030-1build3 [87.2 kB]
+Get:5 http://jp.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libllvm14 amd64 1:14.0.0-1ubuntu1.1 [24.0 MB]
+Get:6 http://jp.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpq5 amd64 14.18-0ubuntu0.22.04.1 [152 kB]
+Get:7 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 postgresql-client-common all 238 [29.6 kB]
+Get:8 http://jp.archive.ubuntu.com/ubuntu jammy-updates/main amd64 postgresql-client-14 amd64 14.18-0ubuntu0.22.04.1 [1,246 kB]
+Get:9 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 postgresql-common all 238 [169 kB]
+Get:10 http://jp.archive.ubuntu.com/ubuntu jammy-updates/main amd64 postgresql-14 amd64 14.18-0ubuntu0.22.04.1 [16.2 MB]
+Get:11 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 postgresql all 14+238 [3,288 B]                                                                                                                                                 
+Get:12 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 postgresql-contrib all 14+238 [3,292 B]                                                                                                                                         
+Get:13 http://jp.archive.ubuntu.com/ubuntu jammy-updates/main amd64 sysstat amd64 12.5.2-2ubuntu0.2 [487 kB]                                                                                                                                
+Fetched 42.5 MB in 6s (6,761 kB/s)                                                                                                                                                                                                          
+Preconfiguring packages ...
+Selecting previously unselected package libcommon-sense-perl:amd64.
+(Reading database ... 117470 files and directories currently installed.)
+Preparing to unpack .../00-libcommon-sense-perl_3.75-2build1_amd64.deb ...
+Unpacking libcommon-sense-perl:amd64 (3.75-2build1) ...
+Selecting previously unselected package libjson-perl.
+Preparing to unpack .../01-libjson-perl_4.04000-1_all.deb ...
+Unpacking libjson-perl (4.04000-1) ...
+Selecting previously unselected package libtypes-serialiser-perl.
+Preparing to unpack .../02-libtypes-serialiser-perl_1.01-1_all.deb ...
+Unpacking libtypes-serialiser-perl (1.01-1) ...
+Selecting previously unselected package libjson-xs-perl.
+Preparing to unpack .../03-libjson-xs-perl_4.030-1build3_amd64.deb ...
+Unpacking libjson-xs-perl (4.030-1build3) ...
+Selecting previously unselected package libllvm14:amd64.
+Preparing to unpack .../04-libllvm14_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking libllvm14:amd64 (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package libpq5:amd64.
+Preparing to unpack .../05-libpq5_14.18-0ubuntu0.22.04.1_amd64.deb ...
+Unpacking libpq5:amd64 (14.18-0ubuntu0.22.04.1) ...
+Selecting previously unselected package libsensors-config.
+Preparing to unpack .../06-libsensors-config_1%3a3.6.0-7ubuntu1_all.deb ...
+Unpacking libsensors-config (1:3.6.0-7ubuntu1) ...
+Selecting previously unselected package libsensors5:amd64.
+Preparing to unpack .../07-libsensors5_1%3a3.6.0-7ubuntu1_amd64.deb ...
+Unpacking libsensors5:amd64 (1:3.6.0-7ubuntu1) ...
+Selecting previously unselected package postgresql-client-common.
+Preparing to unpack .../08-postgresql-client-common_238_all.deb ...
+Unpacking postgresql-client-common (238) ...
+Selecting previously unselected package postgresql-client-14.
+Preparing to unpack .../09-postgresql-client-14_14.18-0ubuntu0.22.04.1_amd64.deb ...
+Unpacking postgresql-client-14 (14.18-0ubuntu0.22.04.1) ...
+Selecting previously unselected package postgresql-common.
+Preparing to unpack .../10-postgresql-common_238_all.deb ...
+Adding 'diversion of /usr/bin/pg_config to /usr/bin/pg_config.libpq-dev by postgresql-common'
+Unpacking postgresql-common (238) ...
+Selecting previously unselected package postgresql-14.
+Preparing to unpack .../11-postgresql-14_14.18-0ubuntu0.22.04.1_amd64.deb ...
+Unpacking postgresql-14 (14.18-0ubuntu0.22.04.1) ...
+Selecting previously unselected package postgresql.
+Preparing to unpack .../12-postgresql_14+238_all.deb ...
+Unpacking postgresql (14+238) ...
+Selecting previously unselected package postgresql-contrib.
+Preparing to unpack .../13-postgresql-contrib_14+238_all.deb ...
+Unpacking postgresql-contrib (14+238) ...
+Selecting previously unselected package sysstat.
+Preparing to unpack .../14-sysstat_12.5.2-2ubuntu0.2_amd64.deb ...
+Unpacking sysstat (12.5.2-2ubuntu0.2) ...
+Setting up postgresql-client-common (238) ...
+Setting up libsensors-config (1:3.6.0-7ubuntu1) ...
+Setting up libpq5:amd64 (14.18-0ubuntu0.22.04.1) ...
+Setting up libcommon-sense-perl:amd64 (3.75-2build1) ...
+Setting up postgresql-client-14 (14.18-0ubuntu0.22.04.1) ...
+update-alternatives: using /usr/share/postgresql/14/man/man1/psql.1.gz to provide /usr/share/man/man1/psql.1.gz (psql.1.gz) in auto mode
+Setting up libsensors5:amd64 (1:3.6.0-7ubuntu1) ...
+Setting up libllvm14:amd64 (1:14.0.0-1ubuntu1.1) ...
+Setting up libtypes-serialiser-perl (1.01-1) ...
+Setting up libjson-perl (4.04000-1) ...
+Setting up sysstat (12.5.2-2ubuntu0.2) ...
+
+Creating config file /etc/default/sysstat with new version
+update-alternatives: using /usr/bin/sar.sysstat to provide /usr/bin/sar (sar) in auto mode
+Created symlink /etc/systemd/system/sysstat.service.wants/sysstat-collect.timer → /lib/systemd/system/sysstat-collect.timer.
+Created symlink /etc/systemd/system/sysstat.service.wants/sysstat-summary.timer → /lib/systemd/system/sysstat-summary.timer.
+Created symlink /etc/systemd/system/multi-user.target.wants/sysstat.service → /lib/systemd/system/sysstat.service.
+Setting up libjson-xs-perl (4.030-1build3) ...
+Setting up postgresql-common (238) ...
+
+Creating config file /etc/postgresql-common/createcluster.conf with new version
+Building PostgreSQL dictionaries from installed myspell/hunspell packages...
+Removing obsolete dictionary files:
+Created symlink /etc/systemd/system/multi-user.target.wants/postgresql.service → /lib/systemd/system/postgresql.service.
+Setting up postgresql-14 (14.18-0ubuntu0.22.04.1) ...
+Creating new PostgreSQL cluster 14/main ...
+/usr/lib/postgresql/14/bin/initdb -D /var/lib/postgresql/14/main --auth-local peer --auth-host scram-sha-256 --no-instructions
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /var/lib/postgresql/14/main ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... Asia/Ho_Chi_Minh
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+update-alternatives: using /usr/share/postgresql/14/man/man1/postmaster.1.gz to provide /usr/share/man/man1/postmaster.1.gz (postmaster.1.gz) in auto mode
+Setting up postgresql-contrib (14+238) ...
+Setting up postgresql (14+238) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.10) ...
+Scanning processes...                                                                                                                                                                                                                        
+Scanning linux images...                                                                                                                                                                                                                     
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@163-44-207-55:/# sudo systemctl status postgresql
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/lib/systemd/system/postgresql.service; enabled; vendor preset: enabled)
+     Active: active (exited) since Wed 2025-09-03 09:08:48 +07; 37s ago
+    Process: 27278 ExecStart=/bin/true (code=exited, status=0/SUCCESS)
+   Main PID: 27278 (code=exited, status=0/SUCCESS)
+        CPU: 2ms
+
+Sep 03 09:08:48 163-44-207-55 systemd[1]: Starting PostgreSQL RDBMS...
+Sep 03 09:08:48 163-44-207-55 systemd[1]: Finished PostgreSQL RDBMS.
+root@163-44-207-55:/# sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'tttnVTI_2025';"
+ALTER ROLE
+root@163-44-207-55:/# sudo -u postgres psql
+psql (14.18 (Ubuntu 14.18-0ubuntu0.22.04.1))
+Type "help" for help.
+
+postgres=# tttnVTI_2025
+postgres-# \q
+root@163-44-207-55:/# sudo ufw delete allow 5432/tcp
+Rule deleted
+Rule deleted (v6)
+root@163-44-207-55:/# sudo ufw allow 5433/tcp
+Rule added
+Rule added (v6)
+root@163-44-207-55:/# sudo ufw status
+Status: active
+
+To                         Action      From
+--                         ------      ----
+OpenSSH                    ALLOW       Anywhere                  
+80/tcp                     ALLOW       Anywhere                  
+443/tcp                    ALLOW       Anywhere                  
+89/tcp                     ALLOW       Anywhere                  
+5000/tcp                   ALLOW       Anywhere                  
+5433/tcp                   ALLOW       Anywhere                  
+OpenSSH (v6)               ALLOW       Anywhere (v6)             
+80/tcp (v6)                ALLOW       Anywhere (v6)             
+443/tcp (v6)               ALLOW       Anywhere (v6)             
+89/tcp (v6)                ALLOW       Anywhere (v6)             
+5000/tcp (v6)              ALLOW       Anywhere (v6)             
+5433/tcp (v6)              ALLOW       Anywhere (v6)             
+
+root@163-44-207-55:/# sudo nano etc/postgresql/14/main/postgresql.conf 
+root@163-44-207-55:/# sudo nano etc/postgresql/14/main/pg_hba.conf 
+root@163-44-207-55:/# sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'tttnVTI_2025';"
+ALTER ROLE
+root@163-44-207-55:/# sudo systemctl restart postgresql
+root@163-44-207-55:/# sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'tttnVTI_2025';"
+ALTER ROLE
+root@163-44-207-55:/# sudo ss -ltnp | grep postgres
+LISTEN 0      244        127.0.1.1:5433       0.0.0.0:*    users:(("postgres",pid=27710,fd=6))                                             
+LISTEN 0      244        127.0.0.1:5433       0.0.0.0:*    users:(("postgres",pid=27710,fd=5))                                             
+root@163-44-207-55:/# sudo nano etc/postgresql/14/main/postgresql.conf 
+root@163-44-207-55:/# sudo systemctl restart postgresql
+root@163-44-207-55:/# sudo ss -ltnp | grep postgres
+LISTEN 0      244        127.0.1.1:5433       0.0.0.0:*    users:(("postgres",pid=27776,fd=6))                                             
+LISTEN 0      244        127.0.0.1:5433       0.0.0.0:*    users:(("postgres",pid=27776,fd=5))                                             
+root@163-44-207-55:/# sudo ufw reload
+Firewall reloaded
+root@163-44-207-55:/# sudo ss -ltnp | grep postgres
+LISTEN 0      244        127.0.1.1:5433       0.0.0.0:*    users:(("postgres",pid=27776,fd=6))                                             
+LISTEN 0      244        127.0.0.1:5433       0.0.0.0:*    users:(("postgres",pid=27776,fd=5))                                             
+root@163-44-207-55:/# sudo nano etc/postgresql/14/main/postgresql.conf 
+root@163-44-207-55:/# sudo ss -ltnp | grep postgres
+LISTEN 0      244        127.0.1.1:5433       0.0.0.0:*    users:(("postgres",pid=27776,fd=6))                                             
+LISTEN 0      244        127.0.0.1:5433       0.0.0.0:*    users:(("postgres",pid=27776,fd=5))                                             
+root@163-44-207-55:/# sudo systemctl restart postgresql
+root@163-44-207-55:/# sudo ss -ltnp | grep postgres
+LISTEN 0      244          0.0.0.0:5433       0.0.0.0:*    users:(("postgres",pid=28290,fd=5))                                             
+LISTEN 0      244             [::]:5433          [::]:*    users:(("postgres",pid=28290,fd=6))                                             
+root@163-44-207-55:/# 
